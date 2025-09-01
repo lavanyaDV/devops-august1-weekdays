@@ -1,0 +1,1 @@
+rpm -aq | grep kernal 
