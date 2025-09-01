@@ -1,0 +1,1 @@
+rpm -afghja | grep git

@@ -1,1 +1,1 @@
-ifconfig
+rpm -aa | grep git
